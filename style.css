@@ -1421,6 +1421,11 @@ MOBILE RESPONSIVENESS ↓
         max-width: none;
     }
 
+    .quality__description {
+        margin-right: 0px;
+        padding-right: 48px;
+    }
+
     .values__list {
         max-width: 20rem;
         flex-direction: column;
@@ -1438,6 +1443,17 @@ MOBILE RESPONSIVENESS ↓
     #testimonials .container {
         padding-top: 5rem;
         padding-bottom: 5rem;
+    }
+
+    #testimonials .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonials__img, .testimonials__description {
+        width: 100%;
+        max-width: 448px;
+        padding-left: 0;
     }
 
     .testimonials__description {
@@ -1474,17 +1490,45 @@ MOBILE RESPONSIVENESS ↓
 }
 
 @media(max-width: 768px) {
+
+    .quality__description, .steps__description, .values__description, .testimonials__description {
+        padding: 0;
+        margin-top: 64px;
+        text-align: center;
+    }
+
+    .quality__description, .quality__img--wrapper, .steps__description, .steps__img--wrapper, .values__description, .values__img, .testimonials__description, .testimonials__img {
+        width: 100%;
+        max-width: 448px;
+    }
+
     #quality .row,
     #values .row {
         flex-direction: column-reverse;
+        align-items: center;
     }
+
     #steps .row,
     #testimonials .row {
         flex-direction: column;
         align-items: center;
     }
+
     #pricing .row {
         margin-top: 40px;
+    }
+
+    .section__para {
+        font-size: 14px;
+    }
+
+    .features {
+        justify-content: center;
+    }
+
+    .feature {
+        width: auto;
+        max-width: 384px;
     }
 }
 
