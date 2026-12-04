@@ -1343,6 +1343,23 @@ MOBILE RESPONSIVENESS ↓
         max-width: 512px;
     }
 
+    .steps__grid {
+        height: 5rem;
+        width: 5rem;
+        bottom: -50px;
+    }
+
+    .plan__bottom {
+        padding-left: 4rem;
+        padding-right: 4rem;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    .plan__button {
+        max-width: none;
+    }
+
     .testimonials__img {
         width: 40%;
     }
@@ -1431,6 +1448,10 @@ MOBILE RESPONSIVENESS ↓
         flex-direction: column;
     }
 
+    .value {
+        margin-top: 2.5rem;
+    }
+
     .plans {
         flex-direction: column;
         align-items: center;
@@ -1465,6 +1486,10 @@ MOBILE RESPONSIVENESS ↓
         padding-bottom: 5rem;
     }
 
+    .start__row {
+        flex-direction: column;
+    }
+
     .start__title {
         text-align: center;
         width: 100%;
@@ -1472,8 +1497,8 @@ MOBILE RESPONSIVENESS ↓
     }
 
     .start__buttons {
-        display: flex;
-        justify-content: flex-end;
+        width: auto;
+        margin-top: 24px;
     }
 
     .start__button {
@@ -1505,7 +1530,6 @@ MOBILE RESPONSIVENESS ↓
     #quality .row,
     #values .row {
         flex-direction: column-reverse;
-        align-items: center;
     }
 
     #steps .row,
@@ -1529,6 +1553,47 @@ MOBILE RESPONSIVENESS ↓
     .feature {
         width: auto;
         max-width: 384px;
+    }
+
+    .step {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step__description {
+        margin-top: 12px;
+        margin-left: 0;
+    }
+
+    .value:nth-of-type(1) {
+        margin-right: 0px;
+    }
+
+    .values__list {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .value {
+        margin-right: 0px;
+        align-items: center;
+    }
+
+    .footer__columns {
+        justify-content: flex-start;
+    }
+
+    .footer__column {
+        width: calc(100% / 3);
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer__copyright, .footer__socials {
+        margin-top: 32px;
     }
 }
 
